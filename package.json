@@ -1,0 +1,9 @@
+{
+  "name": "project-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local organizer for your code projects: git/GitHub status, board, todos and notes.",
+  "type": "module",
+  "scripts": { "start": "node server.mjs" },
+  "engines": { "node": ">=18" }
+}

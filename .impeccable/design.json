@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T08:55:55.043747+00:00",
+  "title": "Design System: Project Hub",
+  "extensions": {
+    "colorMeta": {
+      "window": {
+        "role": "neutral",
+        "displayName": "Window",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#737373",
+          "#999999",
+          "#bfbfbf",
+          "#dedede",
+          "#f2f2f2"
+        ]
+      },
+      "sidebar": {
+        "role": "neutral",
+        "displayName": "Sidebar Grey",
+        "tonalRamp": [
+          "#252528",
+          "#3d3d43",
+          "#55555e",
+          "#6d6d79",
+          "#94949e",
+          "#bcbcc2",
+          "#dcdcdf",
+          "#f2f2f3"
+        ]
+      },
+      "grouped": {
+        "role": "neutral",
+        "displayName": "Grouped Background",
+        "tonalRamp": [
+          "#23232a",
+          "#3a3a46",
+          "#505062",
+          "#66667f",
+          "#8e8ea4",
+          "#b9b9c5",
+          "#dbdbe1",
+          "#f1f1f3"
+        ]
+      },
+      "label": {
+        "role": "neutral",
+        "displayName": "Label",
+        "tonalRamp": [
+          "#252527",
+          "#3e3e42",
+          "#57575c",
+          "#6f6f76",
+          "#96969c",
+          "#bdbdc1",
+          "#dddddf",
+          "#f2f2f3"
+        ]
+      },
+      "label-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Label",
+        "tonalRamp": [
+          "#262627",
+          "#3f3f41",
+          "#57575b",
+          "#707075",
+          "#97979b",
+          "#bebec0",
+          "#ddddde",
+          "#f2f2f2"
+        ]
+      },
+      "label-sidebar": {
+        "role": "neutral",
+        "displayName": "Sidebar Label",
+        "tonalRamp": [
+          "#252527",
+          "#3e3e41",
+          "#57575b",
+          "#707076",
+          "#96969c",
+          "#bebec1",
+          "#dddddf",
+          "#f2f2f2"
+        ]
+      },
+      "blue": {
+        "role": "primary",
+        "displayName": "System Blue",
+        "tonalRamp": [
+          "#082544",
+          "#0a3d76",
+          "#0856aa",
+          "#036ee2",
+          "#3995f9",
+          "#89bdf5",
+          "#c4ddf8",
+          "#e9f2fc"
+        ]
+      },
+      "link": {
+        "role": "primary",
+        "displayName": "Link Blue",
+        "tonalRamp": [
+          "#082644",
+          "#0a4076",
+          "#0859aa",
+          "#0373e2",
+          "#3999f9",
+          "#89bff5",
+          "#c4def8",
+          "#e9f2fc"
+        ]
+      },
+      "orange-text": {
+        "role": "secondary",
+        "displayName": "Warning Text",
+        "tonalRamp": [
+          "#442208",
+          "#76390a",
+          "#aa4e08",
+          "#e26403",
+          "#f98c39",
+          "#f5b889",
+          "#f8dac4",
+          "#fcf1e9"
+        ]
+      },
+      "red-text": {
+        "role": "secondary",
+        "displayName": "Destructive Text",
+        "tonalRamp": [
+          "#44080e",
+          "#760a14",
+          "#aa0818",
+          "#e20319",
+          "#f9394c",
+          "#f58994",
+          "#f8c4c9",
+          "#fce9eb"
+        ]
+      },
+      "tag-red": {
+        "role": "tertiary",
+        "displayName": "Tag Red \u00b7 Not in git",
+        "tonalRamp": [
+          "#440b08",
+          "#760f0a",
+          "#aa1108",
+          "#e20f03",
+          "#f94339",
+          "#f58f89",
+          "#f8c7c4",
+          "#fceae9"
+        ]
+      },
+      "tag-orange": {
+        "role": "tertiary",
+        "displayName": "Tag Orange \u00b7 Unsaved work",
+        "tonalRamp": [
+          "#442b08",
+          "#76490a",
+          "#aa6708",
+          "#e28603",
+          "#f9a939",
+          "#f5c889",
+          "#f8e2c4",
+          "#fcf4e9"
+        ]
+      },
+      "tag-yellow": {
+        "role": "tertiary",
+        "displayName": "Tag Yellow \u00b7 Git, no remote",
+        "tonalRamp": [
+          "#443808",
+          "#76600a",
+          "#aa8a08",
+          "#e2b603",
+          "#f9d339",
+          "#f5e089",
+          "#f8edc4",
+          "#fcf8e9"
+        ]
+      },
+      "tag-green": {
+        "role": "tertiary",
+        "displayName": "Tag Green \u00b7 Backed up",
+        "tonalRamp": [
+          "#15381d",
+          "#205f30",
+          "#2a8942",
+          "#32b452",
+          "#61d17d",
+          "#a0dfaf",
+          "#cfedd6",
+          "#edf8f0"
+        ]
+      },
+      "tag-purple": {
+        "role": "tertiary",
+        "displayName": "Tag Purple \u00b7 GitHub only",
+        "tonalRamp": [
+          "#2d123b",
+          "#4c1b65",
+          "#6b2290",
+          "#8c27be",
+          "#ae58da",
+          "#cb9ae4",
+          "#e4ccef",
+          "#f4ecf9"
+        ]
+      },
+      "tag-gray": {
+        "role": "tertiary",
+        "displayName": "Tag Gray \u00b7 Group / user tag",
+        "tonalRamp": [
+          "#262627",
+          "#3f3f41",
+          "#57575b",
+          "#707075",
+          "#97979b",
+          "#bebec0",
+          "#ddddde",
+          "#f2f2f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "title": {
+        "displayName": "Toolbar Title",
+        "purpose": "View title in the unified toolbar."
+      },
+      "inspector-title": {
+        "displayName": "Inspector Title",
+        "purpose": "Project name at the top of the inspector."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All UI text at macOS 13px scale."
+      },
+      "secondary": {
+        "displayName": "Secondary",
+        "purpose": "Descriptions, cells, metadata."
+      },
+      "section-label": {
+        "displayName": "Section Label",
+        "purpose": "Sidebar group and inspector group titles, sentence case."
+      },
+      "mono": {
+        "displayName": "SF Mono",
+        "purpose": "Paths, branches and shell commands only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "button",
+        "value": "0 .5px 1.5px rgba(0,0,0,.12), 0 0 0 .5px rgba(0,0,0,.1)",
+        "purpose": "macOS push buttons and popups."
+      },
+      {
+        "name": "card",
+        "value": "0 1px 2px rgba(0,0,0,.06), 0 0 0 .5px rgba(0,0,0,.08)",
+        "purpose": "Board cards at rest."
+      },
+      {
+        "name": "card-hover",
+        "value": "0 3px 10px rgba(0,0,0,.08), 0 0 0 .5px rgba(0,0,0,.1)",
+        "purpose": "Board card hover."
+      },
+      {
+        "name": "sheet",
+        "value": "-8px 0 32px rgba(0,0,0,.14), 0 0 0 .5px rgba(0,0,0,.12)",
+        "purpose": "Inspector sheet."
+      },
+      {
+        "name": "focus",
+        "value": "0 0 0 3px rgba(0,122,255,.45)",
+        "purpose": "Keyboard focus ring."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-sheet",
+        "value": "cubic-bezier(.22,1,.36,1) 280ms",
+        "purpose": "Inspector slide-in; the one authored motion."
+      },
+      {
+        "name": "hover",
+        "value": "150ms",
+        "purpose": "Card shadow and field focus transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "820px"
+      },
+      {
+        "name": "list-compact",
+        "value": "1180px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Push Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Default macOS push button.",
+      "html": "<button class=\"ds-btn\">Rescan</button>",
+      "css": ".ds-btn{height:26px;padding:0 11px;border:0;border-radius:6px;background:#fff;color:#1d1d1f;font:13px -apple-system,sans-serif;box-shadow:0 .5px 1.5px rgba(0,0,0,.12),0 0 0 .5px rgba(0,0,0,.1)}.ds-btn:hover{background:#f7f7f8}.ds-btn:active{background:#ececee}.ds-btn:focus-visible{outline:3px solid rgba(0,122,255,.45);outline-offset:1px}"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Filled system blue for the one main action.",
+      "html": "<button class=\"ds-btn-primary\">Add</button>",
+      "css": ".ds-btn-primary{height:26px;padding:0 11px;border:0;border-radius:6px;background:#007aff;color:#fff;font:13px -apple-system,sans-serif;box-shadow:0 .5px 1px rgba(0,0,0,.2)}.ds-btn-primary:hover{background:#0071eb}.ds-btn-primary:focus-visible{outline:3px solid rgba(0,122,255,.45);outline-offset:1px}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "Grey capsule search in the toolbar.",
+      "html": "<input class=\"ds-search\" placeholder=\"Search\">",
+      "css": ".ds-search{height:28px;width:240px;padding:0 8px;border:0;border-radius:7px;background:rgba(0,0,0,.06);font:13px -apple-system,sans-serif;outline:none}.ds-search:focus{background:#fff;box-shadow:0 0 0 3px rgba(0,122,255,.4),0 0 0 .5px rgba(0,0,0,.2)}"
+    },
+    {
+      "name": "Sidebar Filter",
+      "kind": "nav",
+      "refersTo": "sidebar-item",
+      "description": "Status filter row with Finder tag dot and count.",
+      "html": "<div class=\"ds-side\"><button class=\"ds-si on\"><i style=\"background:#ff9500\"></i>Unsaved work<b>14</b></button><button class=\"ds-si\"><i style=\"background:#34c759\"></i>Backed up<b>17</b></button></div>",
+      "css": ".ds-side{background:#ececee;padding:8px;width:220px}.ds-si{display:flex;align-items:center;gap:8px;width:100%;height:28px;padding:0 8px;border:0;border-radius:6px;background:none;font:13px -apple-system,sans-serif;color:#1d1d1f}.ds-si:hover{background:rgba(0,0,0,.045)}.ds-si.on{background:rgba(0,0,0,.08)}.ds-si i{width:9px;height:9px;border-radius:50%}.ds-si b{margin-left:auto;font-weight:400;font-size:12px;color:#5c5c61}"
+    },
+    {
+      "name": "Status Tag",
+      "kind": "chip",
+      "refersTo": "status",
+      "description": "Finder tag dot plus label; the status signature.",
+      "html": "<span class=\"ds-status\"><i></i>Git, no remote</span>",
+      "css": ".ds-status{display:inline-flex;align-items:center;gap:6px;font:13px -apple-system,sans-serif;color:#1d1d1f}.ds-status i{width:9px;height:9px;border-radius:50%;background:#ffcc00;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.18)}"
+    },
+    {
+      "name": "Inspector Group",
+      "kind": "custom",
+      "refersTo": "group",
+      "description": "System Settings grouped rows.",
+      "html": "<div class=\"ds-wrap\"><div class=\"ds-gt\">Tracking</div><div class=\"ds-group\"><div class=\"ds-row\"><span>Board column</span><span class=\"v\">Active</span></div><div class=\"ds-row\"><span>Tags</span><span class=\"v\">client, web</span></div></div></div>",
+      "css": ".ds-wrap{background:#f5f5f7;padding:12px;font:13px -apple-system,sans-serif}.ds-gt{font-weight:600;margin:0 0 6px 2px}.ds-group{background:#fff;border-radius:10px;box-shadow:0 0 0 .5px rgba(0,0,0,.06)}.ds-row{display:flex;justify-content:space-between;min-height:38px;align-items:center;padding:0 12px}.ds-row+.ds-row{border-top:.5px solid rgba(60,60,67,.14)}.ds-row .v{color:#6e6e73}"
+    },
+    {
+      "name": "Reminders Todo",
+      "kind": "custom",
+      "refersTo": "todo",
+      "description": "Round checkbox todo row.",
+      "html": "<label class=\"ds-todo\"><input type=\"checkbox\" checked>Push to a private GitHub repo</label>",
+      "css": ".ds-todo{display:flex;gap:10px;align-items:center;padding:7px 0;border-bottom:.5px solid rgba(60,60,67,.14);font:13px -apple-system,sans-serif}.ds-todo input{appearance:none;width:17px;height:17px;border-radius:50%;border:1.5px solid #c7c7cc;margin:0}.ds-todo input:checked{border-color:#007aff;background:radial-gradient(circle,#007aff 0 4.5px,transparent 5px)}"
+    },
+    {
+      "name": "Board Card",
+      "kind": "card",
+      "refersTo": "board-card",
+      "description": "Draggable project card on the board.",
+      "html": "<div class=\"ds-card\"><b>bill-tracker</b><span><i></i>Git, no remote \u00b7 2 wk ago</span></div>",
+      "css": ".ds-card{display:flex;flex-direction:column;gap:5px;width:250px;background:#fff;border-radius:8px;padding:9px 10px;font:13px -apple-system,sans-serif;box-shadow:0 1px 2px rgba(0,0,0,.06),0 0 0 .5px rgba(0,0,0,.08);transition:box-shadow .15s}.ds-card:hover{box-shadow:0 3px 10px rgba(0,0,0,.08),0 0 0 .5px rgba(0,0,0,.1)}.ds-card span{display:flex;gap:6px;align-items:center;font-size:11.5px;color:#6e6e73}.ds-card i{width:9px;height:9px;border-radius:50%;background:#ffcc00}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A Mac app in a browser tab",
+    "overview": "Finder's sidebar and list, System Settings' grouped inspector, light and dark, following the Mac. Conventions the owner already knows; craft shows in alignment, hairlines and the Finder tag colours that carry status.",
+    "keyCharacteristics": [
+      "Finder-style sidebar with status filters and counts",
+      "Zebra list with two-line cells",
+      "System Settings grouped inspector",
+      "Finder tag dots for status everywhere",
+      "Reminders-style round todo checkboxes"
+    ],
+    "rules": [
+      {
+        "name": "The Finder Tag Rule",
+        "body": "Status is a tag-colour dot plus a dark text label, identical in every view.",
+        "section": "colors"
+      },
+      {
+        "name": "The Warning Text Rule",
+        "body": "Only at-risk counts use #c45500 text.",
+        "section": "colors"
+      },
+      {
+        "name": "Mono Means Data",
+        "body": "SF Mono only for paths, branches and commands.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do use standard macOS controls",
+      "Do pair every status dot with a label",
+      "Do use drawn SVG icons at 1.6 stroke",
+      "Do keep secondary text at #6e6e73 or darker"
+    ],
+    "donts": [
+      "Don't use big-number stat cards",
+      "Don't use coloured left borders or tinted callouts",
+      "Don't use emoji or glyphs as icons",
+      "Don't hard-code colours; every surface needs a light and dark token",
+      "Don't add downloaded fonts without the owner's decision"
+    ]
+  }
+}
